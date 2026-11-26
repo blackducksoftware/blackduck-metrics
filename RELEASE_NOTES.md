@@ -1,5 +1,11 @@
 # Release Notes:
 
+**Changes in : 2026.11.0**
+
+* Added LTS version support.  LTS versions are not captured in the statistics, security risk charts and project and version summary sheets.  Note not all information is available for LTS versions so this is why they are excluded from operational or license risk charts.  
+* Updated data retention settings to collect the settings for 2026.x versions of Black Duck onwards.  
+* Upgraded dependencies blackduck-common and Apache POI.
+
 **Changes in : 2026.6.0**
 
 * Fix to hide project owner name when hide names is selected.  
